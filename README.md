@@ -18,7 +18,17 @@ Whether you're looking to monitor your survival vs. flexible spending, track mul
 
 ## 📸 Screenshots
 
-*(Add your screenshots here later)*
+<p align="center">
+  <img src="assets/screenshots/home.jpeg" width="250" />
+  <img src="assets/screenshots/Analytics%201.jpeg" width="250" />
+  <img src="assets/screenshots/Analytics%202.jpeg" width="250" />
+  <img src="assets/screenshots/Utilities.jpeg" width="250" />
+  <img src="assets/screenshots/Kameti%20Ledger.jpeg" width="250" />
+  <img src="assets/screenshots/Petrol%20Budgter.jpeg" width="250" />
+  <img src="assets/screenshots/transaction%20Income.jpeg" width="250" />
+  <img src="assets/screenshots/trasaction%20Expense.jpeg" width="250" />
+  <img src="assets/screenshots/transaction%20Bill.jpeg" width="250" />
+</p>
 
 ---
 
